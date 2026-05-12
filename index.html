@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JobHunter · AI 求职辅导平台</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF8F5;--coral:#FF6B4A;--coral-dk:#E5502E;--mint:#2EC4B6;--gold:#F5A623;--ink:#1A1A1A;--ink2:#3D3D3D;--ink3:#6B6B6B;--white:#FFF;--r:18px;--ease:cubic-bezier(0.34,1.4,0.64,1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter','Noto Serif SC',-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(255,107,74,0.12) 0%,transparent 70%);top:-100px;right:-100px;border-radius:50%;animation:float 8s ease-in-out infinite}
+.hero::after{content:'';position:absolute;width:300px;height:300px;background:radial-gradient(circle,rgba(46,196,182,0.1) 0%,transparent 70%);bottom:-50px;left:-50px;border-radius:50%;animation:float 6s ease-in-out 2s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
+.hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,107,74,0.1);border:1px solid rgba(255,107,74,0.2);border-radius:20px;padding:.35rem 1rem;font-size:.8rem;color:var(--coral);font-weight:500;margin-bottom:1.5rem}
+h1{font-family:'Noto Serif SC',serif;font-size:clamp(2.2rem,5vw,3.5rem);font-weight:700;line-height:1.25;margin-bottom:1rem}
+h1 em{font-style:normal;color:var(--coral)}
+.subtitle{font-size:1.15rem;color:var(--ink3);max-width:520px;margin-bottom:2.5rem}
+.btns{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin-bottom:3rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 2rem;border-radius:12px;font-size:1rem;font-weight:600;text-decoration:none;transition:all .3s var(--ease);cursor:pointer;border:none}
+.btn-fill{background:var(--coral);color:var(--white);box-shadow:0 4px 20px rgba(255,107,74,0.3)}
+.btn-fill:hover{background:var(--coral-dk);transform:translateY(-2px);box-shadow:0 6px 30px rgba(255,107,74,0.4)}
+.btn-outline{background:transparent;color:var(--ink2);border:1.5px solid rgba(26,26,26,0.15)}
+.btn-outline:hover{border-color:var(--coral);color:var(--coral)}
+.features{padding:5rem 2rem;max-width:900px;margin:0 auto}
+.features h2{font-family:'Noto Serif SC',serif;text-align:center;font-size:2rem;margin-bottom:3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.card{background:var(--white);border-radius:var(--r);padding:1.8rem;box-shadow:0 2px 20px rgba(26,26,26,0.06);transition:transform .3s var(--ease),box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 40px rgba(26,26,26,0.1)}
+.card-icon{font-size:2rem;margin-bottom:.8rem}
+.card h3{font-size:1.05rem;font-weight:600;margin-bottom:.4rem}
+.card p{font-size:.88rem;color:var(--ink3);line-height:1.6}
+.tech{text-align:center;padding:3rem 2rem;color:var(--ink3);font-size:.85rem;border-top:1px solid rgba(26,26,26,0.06)}
+.tech span{display:inline-block;background:rgba(255,107,74,0.08);border:1px solid rgba(255,107,74,0.15);border-radius:8px;padding:.25rem .7rem;margin:.3rem;font-size:.78rem;color:var(--coral)}
+footer{text-align:center;padding:2rem;color:var(--ink3);font-size:.8rem}
+footer .heart{color:var(--coral)}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="hero-badge">🎯 独立开发</div>
+  <h1>JobHunter<br><em>AI 求职辅导平台</em></h1>
+  <p class="subtitle">8 个功能模块，覆盖从简历优化到面试模拟的全流程。AI 驱动，隐私优先，数据不出本机。</p>
+  <div class="btns">
+    <a href="https://github.com/quiet-bluehat/jobhunter" target="_blank" class="btn btn-fill">⌨ GitHub 源码</a>
+    <a href="https://quiet-bluehat.github.io" target="_blank" class="btn btn-outline">← 返回主页</a>
+  </div>
+</section>
+
+<section class="features">
+  <h2>功能<em>模块</em></h2>
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">📄</div>
+      <h3>简历-JD 匹配评分</h3>
+      <p>上传简历，AI 自动分析与目标岗位的匹配度，指出差距和优化方向。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🎤</div>
+      <h3>AI 模拟面试</h3>
+      <p>根据岗位和简历生成个性化面试题，实时评估回答质量。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🃏</div>
+      <h3>技能卡片生成</h3>
+      <p>从简历和项目经历中提取核心技能，生成可分享的能力卡片。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📊</div>
+      <h3>Kanban 求职追踪</h3>
+      <p>拖拽式管理投递进度：待投递→已投递→面试→offer，一目了然。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📚</div>
+      <h3>个人知识库</h3>
+      <p>沉淀面经、行业知识、学习笔记，AI 辅助检索和关联。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔒</div>
+      <h3>隐私优先</h3>
+      <p>AES-256 加密存储，支持本地 AI 推理（Ollama），原始数据不出本机。</p>
+    </div>
+  </div>
+</section>
+
+<div class="tech">
+  <span>FastAPI</span><span>Next.js 14</span><span>PostgreSQL</span>
+  <span>Ollama</span><span>AES-256</span><span>Local-First</span>
+</div>
+
+<footer>© 2026 胡安静 · Built with care <span class="heart">♥</span> and a little bit of soul</footer>
+</body>
+</html>
